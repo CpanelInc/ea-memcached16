@@ -22,7 +22,7 @@
 Name:    ea-memcached16
 Vendor:  cPanel, Inc.
 Summary: Memcached
-Version: 1.6.46
+Version: 1.6.47
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4572 for more details
 %define release_prefix 1
 Release: %{release_prefix}%{?dist}.cpanel
@@ -82,6 +82,9 @@ EOF
 /opt/cpanel/ea-memcached16
 
 %changelog
+* Tue Dec 15 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.6.47-1
+- EA-13710: Update ea-memcached16 from v1.6.46 to v1.6.47
+
 * Sat Dec 05 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.6.46-1
 - EA-13683: Update ea-memcached16 from v1.6.45 to v1.6.46
 
